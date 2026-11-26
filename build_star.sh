@@ -53,7 +53,7 @@ mkdir -p "$OUT_DIR"
 make "${MAKE_ARGS[@]}" star_dsl_defconfig
 
 scripts/config --file "$OUT_DIR/.config" \
-  --set-str LOCALVERSION "-qgki+" \
+  --set-str LOCALVERSION "-qgki-g4dfe63e0666f" \
   --enable MODVERSIONS \
   --disable DEBUG_FS \
   --disable PAGE_OWNER \
